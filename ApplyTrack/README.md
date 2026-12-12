@@ -55,9 +55,9 @@ In `server`, '.env' set:
 ```env
 PORT=5000
 
-MONGODB_URI=mongodb://127.0.0.1:27017/applytrack
+MONGODB_URI=your_mongodb_url
 
-JWT_SECRET=qwertyuiop12345
+JWT_SECRET=your_key
 
 CLIENT_URL=http://localhost:5173
 ```
