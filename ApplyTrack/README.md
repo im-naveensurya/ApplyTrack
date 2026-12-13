@@ -149,9 +149,9 @@ Automated test suites are not included yet; use the checklist and Postman/manual
 
 Add your own screenshots after running the application:
 
-- `docs/screenshots/login.png`
-- `docs/screenshots/dashboard.png`
-- `docs/screenshots/applications.png`
+- `screenshots/login page`
+- `screenshots/dashboard page`
+- `screenshots/applications page`
 
 Add a short screen recording or hosted demo URL here when available.
 
